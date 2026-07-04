@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Royal Bone China Dinner Set",
+    "pieces": 72,
+    "price": "Rs. 24,999",
+    "material": "Bone China",
+    "color": "White with Golden Border"
+  },
+  {
+    "name": "Classic Ceramic Dinner Set",
+    "pieces": 36,
+    "price": "Rs. 8,999",
+    "material": "Ceramic",
+    "color": "Black"
+  },
+  {
+    "name": "Regatta DG Dinner Set",
+    "pieces": 72,
+    "price": "Rs. 18,500",
+    "material": "Melamine",
+    "color": "All Color Available"
+  },
+  {
+    "name": "Indulge DG Dinner Set",
+    "pieces": 75,
+    "price": "Rs. 16,800",
+    "material": "Melamine",
+    "color": "All Color Available"
+  }
+]

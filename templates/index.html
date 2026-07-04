@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SR Smart Sales Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🤖 SR Smart Sales Assistant</h1>
+        <div class="top-bar">
+    <a href="/clear">
+        <button type="button">🗑 Clear Chat</button>
+    </a>
+</div>
+
+        <form method="POST">
+            <input
+                type="text"
+                name="user_input"
+                placeholder="Ask about dinner sets..."
+                required>
+
+            <button type="submit">Send</button>
+        </form>
+
+        {% for chat in history %}
+
+        <div class="user">
+            <b>You:</b><br>
+            {{ chat.question }}
+        </div>
+
+        <div class="ai">
+            <b>SR AI:</b><br>
+            {{ chat.answer }}
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
